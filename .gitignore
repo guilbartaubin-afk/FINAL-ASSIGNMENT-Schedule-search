@@ -1,0 +1,3 @@
+multiply
+*.exe
+__pycache__/
